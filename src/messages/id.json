@@ -1,0 +1,449 @@
+{
+  "common": {
+    "appName": "MycoSync",
+    "tagline": "Sistem Budidaya Jamur Tiram Cerdas",
+    "loading": "Memuat...",
+    "save": "Simpan",
+    "cancel": "Batal",
+    "delete": "Hapus",
+    "edit": "Edit",
+    "add": "Tambah",
+    "search": "Cari",
+    "filter": "Filter",
+    "export": "Ekspor",
+    "back": "Kembali",
+    "next": "Berikutnya",
+    "previous": "Sebelumnya",
+    "confirm": "Konfirmasi",
+    "close": "Tutup",
+    "submit": "Kirim",
+    "reset": "Reset",
+    "view": "Lihat",
+    "details": "Detail",
+    "status": "Status",
+    "actions": "Aksi",
+    "name": "Nama",
+    "description": "Deskripsi",
+    "createdAt": "Dibuat",
+    "updatedAt": "Diperbarui",
+    "yes": "Ya",
+    "no": "Tidak",
+    "online": "Online",
+    "offline": "Offline",
+    "active": "Aktif",
+    "inactive": "Tidak Aktif",
+    "noData": "Tidak ada data",
+    "error": "Terjadi kesalahan",
+    "retry": "Coba lagi",
+    "comingSoon": "Segera hadir",
+    "lockedFeature": "Fitur ini memerlukan paket yang lebih tinggi",
+    "upgrade": "Upgrade Paket"
+  },
+  "nav": {
+    "dashboard": "Dasbor",
+    "kumbung": "Kumbung",
+    "batches": "Batch",
+    "harvest": "Panen",
+    "waste": "Limbah",
+    "alerts": "Peringatan",
+    "reports": "Laporan",
+    "guide": "Panduan",
+    "camera": "Kamera AI",
+    "chatbot": "Asisten AI",
+    "settings": "Pengaturan",
+    "organization": "Organisasi",
+    "billing": "Tagihan",
+    "admin": "Admin",
+    "logout": "Keluar",
+    "profile": "Profil"
+  },
+  "auth": {
+    "login": "Masuk",
+    "register": "Buat Akun",
+    "logout": "Keluar",
+    "email": "Alamat email",
+    "password": "Kata sandi",
+    "confirmPassword": "Konfirmasi kata sandi",
+    "name": "Nama lengkap",
+    "organizationName": "Nama kebun / organisasi",
+    "rememberMe": "Ingat saya",
+    "forgotPassword": "Lupa kata sandi?",
+    "noAccount": "Belum punya akun?",
+    "haveAccount": "Sudah punya akun?",
+    "signUp": "Daftar",
+    "signIn": "Masuk",
+    "loggingIn": "Masuk...",
+    "registering": "Membuat akun...",
+    "errors": {
+      "emailRequired": "Email wajib diisi",
+      "passwordRequired": "Kata sandi wajib diisi",
+      "passwordMin": "Kata sandi minimal 8 karakter",
+      "passwordMismatch": "Kata sandi tidak cocok",
+      "nameRequired": "Nama wajib diisi",
+      "orgNameRequired": "Nama organisasi wajib diisi",
+      "invalidCredentials": "Email atau kata sandi salah",
+      "emailExists": "Akun dengan email ini sudah terdaftar"
+    },
+    "trial": "Mulai uji coba gratis 14 hari — tanpa kartu kredit"
+  },
+  "landing": {
+    "hero": {
+      "title": "Budidaya Jamur Cerdas, Lebih Mudah",
+      "subtitle": "Pantau, otomatisasi, dan optimalkan kumbung jamur tiram Anda dengan sensor IoT real-time, wawasan AI, dan pelacakan panen berbasis data.",
+      "cta": "Mulai Uji Coba Gratis",
+      "demo": "Lihat Demo",
+      "stats": {
+        "farms": "Kebun Aktif",
+        "uptime": "Uptime Sistem",
+        "harvests": "Panen Tercatat",
+        "accuracy": "Akurasi Sensor"
+      }
+    },
+    "features": {
+      "title": "Semua yang Anda butuhkan untuk budidaya lebih cerdas",
+      "subtitle": "Dari pemantauan sensor hingga analitik panen — semua dalam satu platform",
+      "monitoring": {
+        "title": "Pemantauan Real-time",
+        "desc": "Pantau suhu, kelembapan, CO₂, dan kelembapan substrat di semua kumbung dengan dasbor sensor langsung."
+      },
+      "automation": {
+        "title": "Otomasi Cerdas",
+        "desc": "Kendalikan fogger, kipas, dan exhaust dari jarak jauh atau atur aturan otomatis berdasarkan ambang sensor."
+      },
+      "ai": {
+        "title": "Wawasan Berbasis AI",
+        "desc": "Dapatkan rekomendasi budidaya, deteksi kontaminasi, dan prediksi hasil panen dengan machine learning."
+      },
+      "harvest": {
+        "title": "Analitik Panen",
+        "desc": "Lacak hasil per batch, grade, dan kumbung. Pahami tren untuk memaksimalkan produksi Anda."
+      },
+      "waste": {
+        "title": "Manajemen Limbah",
+        "desc": "Catat dan arahkan limbah baglog ke kompos, pakan ternak, atau biomassa untuk pertanian berkelanjutan."
+      },
+      "alerts": {
+        "title": "Peringatan Cerdas",
+        "desc": "Dapatkan notifikasi segera saat kondisi keluar dari rentang optimal sebelum kontaminasi terjadi."
+      }
+    },
+    "pricing": {
+      "title": "Harga sederhana dan transparan",
+      "subtitle": "Pilih paket yang sesuai dengan ukuran kebun Anda",
+      "starter": {
+        "name": "Starter",
+        "price": "Gratis",
+        "desc": "Untuk kebun kecil yang baru memulai",
+        "features": [
+          "Hingga 5 kumbung",
+          "Pemantauan sensor real-time",
+          "Kontrol aktuator manual",
+          "Pelacakan batch & panen",
+          "Riwayat data 90 hari",
+          "Peringatan email"
+        ]
+      },
+      "smart": {
+        "name": "Smart",
+        "price": "Rp 450.000",
+        "period": "/bulan",
+        "desc": "Untuk operasi yang berkembang dengan wawasan AI",
+        "features": [
+          "Hingga 10 kumbung",
+          "Semua fitur Starter",
+          "Rekomendasi budidaya AI",
+          "Asisten chatbot AI dalam aplikasi",
+          "Laporan lanjutan & ekspor",
+          "Riwayat data 1 tahun"
+        ]
+      },
+      "pro": {
+        "name": "Pro",
+        "price": "Rp 1.200.000",
+        "period": "/bulan",
+        "desc": "Untuk kebun profesional dengan otomasi penuh",
+        "features": [
+          "Hingga 20 kumbung",
+          "Semua fitur Smart",
+          "Deteksi kontaminasi computer vision",
+          "Analisis snapshot kamera",
+          "Dukungan prioritas",
+          "Integrasi kustom"
+        ]
+      },
+      "popular": "Paling Populer",
+      "getStarted": "Mulai Sekarang",
+      "contactUs": "Hubungi Kami"
+    },
+    "cta": {
+      "title": "Siap untuk berkembang lebih cerdas?",
+      "subtitle": "Bergabunglah dengan kebun yang sudah menggunakan MycoSync untuk meningkatkan hasil dan mengurangi kerugian.",
+      "button": "Mulai Uji Coba Gratis"
+    }
+  },
+  "dashboard": {
+    "title": "Dasbor",
+    "welcome": "Selamat datang, {name}",
+    "overview": "Ikhtisar Kebun",
+    "totalKumbung": "Total Kumbung",
+    "onlineKumbung": "Online",
+    "activeBatches": "Batch Aktif",
+    "todayHarvest": "Panen Hari Ini",
+    "openAlerts": "Peringatan Aktif",
+    "recentActivity": "Aktivitas Terbaru",
+    "sensorSummary": "Ringkasan Sensor",
+    "quickActions": "Aksi Cepat",
+    "addKumbung": "Tambah Kumbung",
+    "newBatch": "Batch Baru",
+    "recordHarvest": "Catat Panen",
+    "viewAlerts": "Lihat Peringatan"
+  },
+  "kumbung": {
+    "title": "Kumbung",
+    "add": "Tambah Kumbung",
+    "edit": "Edit Kumbung",
+    "delete": "Hapus Kumbung",
+    "detail": "Detail Kumbung",
+    "deviceId": "ID Perangkat",
+    "location": "Lokasi",
+    "mqttTopic": "Prefiks Topik MQTT",
+    "packageTier": "Paket",
+    "lastSeen": "Terakhir Terlihat",
+    "sensors": "Sensor Langsung",
+    "temperature": "Suhu",
+    "humidity": "Kelembapan",
+    "co2": "CO₂",
+    "moisture": "Kelembapan Substrat",
+    "actuators": "Aktuator",
+    "fogger": "Fogger",
+    "fan": "Kipas",
+    "exhaust": "Exhaust",
+    "light": "Lampu",
+    "turnOn": "Nyalakan",
+    "turnOff": "Matikan",
+    "history": "Riwayat Sensor",
+    "noKumbung": "Belum ada kumbung",
+    "addFirst": "Tambahkan kumbung pertama Anda untuk memulai",
+    "deleteConfirm": "Apakah Anda yakin ingin menghapus {name}? Semua data terkait akan dihapus.",
+    "unit": {
+      "temperature": "°C",
+      "humidity": "%",
+      "co2": "ppm",
+      "moisture": "%"
+    },
+    "status": {
+      "optimal": "Optimal",
+      "warning": "Peringatan",
+      "critical": "Kritis",
+      "unknown": "Tidak ada data"
+    }
+  },
+  "batches": {
+    "title": "Batch",
+    "add": "Batch Baru",
+    "edit": "Edit Batch",
+    "batchCode": "Kode Batch",
+    "spawnType": "Jenis Bibit",
+    "spawnBatchCode": "Kode Batch Bibit",
+    "baglogCount": "Jumlah Baglog",
+    "currentStage": "Tahap Saat Ini",
+    "startedAt": "Dimulai",
+    "estimatedHarvest": "Estimasi Panen",
+    "stages": {
+      "preparation": "Persiapan",
+      "sterilization": "Sterilisasi",
+      "inoculation": "Inokulasi",
+      "incubation": "Inkubasi",
+      "fruiting": "Fruiting",
+      "completed": "Selesai",
+      "failed": "Gagal"
+    },
+    "checklist": "Checklist Tahap",
+    "stageLog": "Log Tahap",
+    "advanceStage": "Maju ke Tahap Berikutnya",
+    "markFailed": "Tandai Gagal",
+    "noBatches": "Tidak ada batch aktif",
+    "startFirst": "Mulai batch pertama Anda untuk memulai pelacakan budidaya"
+  },
+  "harvest": {
+    "title": "Log Panen",
+    "add": "Catat Panen",
+    "harvestNumber": "Panen ke-",
+    "weightKg": "Berat (kg)",
+    "quality": "Grade Kualitas",
+    "pricePerKg": "Harga per kg",
+    "totalRevenue": "Total Pendapatan",
+    "harvestedAt": "Waktu Panen",
+    "grades": {
+      "grade_a": "Grade A",
+      "grade_b": "Grade B",
+      "grade_c": "Grade C",
+      "rejected": "Ditolak"
+    },
+    "summary": {
+      "totalWeight": "Total Berat",
+      "totalRevenue": "Total Pendapatan",
+      "avgYield": "Rata-rata Hasil/Batch",
+      "bestGrade": "% Grade Terbaik"
+    }
+  },
+  "waste": {
+    "title": "Manajemen Limbah",
+    "add": "Catat Limbah",
+    "wasteType": "Jenis Limbah",
+    "weightKg": "Berat (kg)",
+    "route": "Rute Pembuangan",
+    "partner": "Mitra Pembuangan",
+    "disposedAt": "Waktu Pembuangan",
+    "routes": {
+      "compost": "Kompos",
+      "animal_feed": "Pakan Ternak",
+      "biomass": "Biomassa",
+      "landfill": "TPA",
+      "other": "Lainnya"
+    },
+    "circularScore": "Skor Ekonomi Sirkular",
+    "diverted": "Limbah Teralihkan dari TPA"
+  },
+  "alerts": {
+    "title": "Peringatan",
+    "openAlerts": "Peringatan Aktif",
+    "resolvedAlerts": "Terselesaikan",
+    "resolve": "Tandai Terselesaikan",
+    "resolvedAt": "Diselesaikan",
+    "severity": {
+      "critical": "Kritis",
+      "warning": "Peringatan",
+      "info": "Informasi"
+    },
+    "types": {
+      "temperature_high": "Suhu Terlalu Tinggi",
+      "temperature_low": "Suhu Terlalu Rendah",
+      "humidity_high": "Kelembapan Terlalu Tinggi",
+      "humidity_low": "Kelembapan Terlalu Rendah",
+      "co2_high": "Kadar CO₂ Tinggi",
+      "moisture_out_of_range": "Kelembapan Substrat di Luar Rentang",
+      "contamination_detected": "Kontaminasi Terdeteksi",
+      "actuator_failure": "Kegagalan Aktuator",
+      "system_offline": "Sistem Offline",
+      "batch_failure": "Kegagalan Batch",
+      "custom": "Peringatan"
+    },
+    "noAlerts": "Tidak ada peringatan aktif — semua baik-baik saja!"
+  },
+  "reports": {
+    "title": "Laporan",
+    "generate": "Buat Laporan",
+    "period": "Periode",
+    "export": "Ekspor ke PDF",
+    "exportCsv": "Ekspor ke CSV",
+    "yieldTrend": "Tren Hasil Panen",
+    "sensorAnalytics": "Analitik Sensor",
+    "batchPerformance": "Performa Batch",
+    "revenueReport": "Laporan Pendapatan",
+    "sustainabilityReport": "Laporan Keberlanjutan",
+    "lockedMessage": "Laporan lanjutan tersedia di paket Smart dan Pro"
+  },
+  "camera": {
+    "title": "Kamera AI",
+    "capture": "Ambil Snapshot",
+    "analyze": "Analisis",
+    "latestSnapshot": "Snapshot Terbaru",
+    "history": "Riwayat Snapshot",
+    "contaminationScore": "Skor Kontaminasi",
+    "growthStage": "Tahap Pertumbuhan",
+    "detections": "Deteksi",
+    "noCamera": "Belum ada snapshot",
+    "lockedMessage": "Computer vision tersedia di paket Pro"
+  },
+  "chatbot": {
+    "title": "Asisten AI",
+    "placeholder": "Tanyakan tentang kondisi budidaya Anda...",
+    "send": "Kirim",
+    "thinking": "Memproses...",
+    "suggestions": [
+      "Mengapa kelembapan saya turun?",
+      "Berapa suhu terbaik untuk fruiting?",
+      "Bagaimana cara mengidentifikasi kontaminasi?",
+      "Kapan saya harus maju ke tahap berikutnya?"
+    ],
+    "lockedMessage": "Chatbot AI tersedia di paket Smart dan Pro"
+  },
+  "settings": {
+    "title": "Pengaturan",
+    "profile": "Profil",
+    "organization": "Organisasi",
+    "notifications": "Notifikasi",
+    "security": "Keamanan",
+    "updateProfile": "Perbarui Profil",
+    "changePassword": "Ubah Kata Sandi",
+    "currentPassword": "Kata sandi saat ini",
+    "newPassword": "Kata sandi baru",
+    "confirmNewPassword": "Konfirmasi kata sandi baru",
+    "language": "Bahasa",
+    "selectLanguage": "Pilih bahasa",
+    "languages": {
+      "en": "English",
+      "id": "Bahasa Indonesia"
+    },
+    "notif": {
+      "emailAlerts": "Peringatan email",
+      "emailAlertsDesc": "Terima notifikasi peringatan melalui email",
+      "criticalOnly": "Hanya peringatan kritis",
+      "criticalOnlyDesc": "Hanya beri tahu saya untuk peringatan tingkat kritis",
+      "harvestReminders": "Pengingat panen",
+      "harvestRemindersDesc": "Ingatkan saya saat batch mendekati prediksi panen",
+      "weeklyReport": "Ringkasan mingguan",
+      "weeklyReportDesc": "Kirimi saya ringkasan produksi mingguan via email"
+    },
+    "dangerZone": "Zona Berbahaya",
+    "deleteOrg": "Hapus Organisasi"
+  },
+  "admin": {
+    "title": "Panel Admin",
+    "members": "Anggota",
+    "assignments": "Penugasan Kumbung",
+    "subscription": "Langganan",
+    "addMember": "Tambah Anggota",
+    "editMember": "Edit Anggota",
+    "tempPasswordHint": "Bagikan kata sandi sementara ini ke anggota baru. Mereka bisa menggantinya setelah login.",
+    "leaveBlankGenerate": "Kosongkan untuk dibuat otomatis",
+    "assignUser": "Tugaskan pengguna...",
+    "noAssignees": "Belum ada penugasan",
+    "currentTier": "Tier Saat Ini",
+    "setTierHint": "Atur tier langganan untuk organisasi ini.",
+    "fullBilling": "Tagihan & paket lengkap",
+    "adminOnlyTier": "Hanya admin yang dapat mengubah tier langganan.",
+    "roles": {
+      "admin": "Admin",
+      "group_manager": "Manajer Kelompok",
+      "farmer": "Petani",
+      "operator": "Operator"
+    }
+  },
+  "billing": {
+    "title": "Tagihan & Langganan",
+    "currentPlan": "Paket Saat Ini",
+    "usage": "Penggunaan",
+    "kumbungUsed": "{used} / {max} Kumbung",
+    "changePlan": "Ubah Paket",
+    "cancelSubscription": "Batalkan Langganan",
+    "invoices": "Faktur",
+    "trialEnds": "Uji coba berakhir {date}",
+    "subscriptionEnds": "Langganan diperbarui {date}"
+  },
+  "organization": {
+    "title": "Organisasi",
+    "members": "Anggota",
+    "inviteMember": "Undang Anggota",
+    "role": "Peran",
+    "roles": {
+      "admin": "Admin",
+      "group_manager": "Manajer Kelompok",
+      "farmer": "Petani",
+      "operator": "Operator"
+    },
+    "removeUser": "Hapus",
+    "pendingInvites": "Undangan Tertunda"
+  }
+}

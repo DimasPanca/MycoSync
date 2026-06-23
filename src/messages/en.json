@@ -1,0 +1,449 @@
+{
+  "common": {
+    "appName": "MycoSync",
+    "tagline": "Smart Oyster Mushroom Cultivation System",
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "search": "Search",
+    "filter": "Filter",
+    "export": "Export",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "confirm": "Confirm",
+    "close": "Close",
+    "submit": "Submit",
+    "reset": "Reset",
+    "view": "View",
+    "details": "Details",
+    "status": "Status",
+    "actions": "Actions",
+    "name": "Name",
+    "description": "Description",
+    "createdAt": "Created",
+    "updatedAt": "Updated",
+    "yes": "Yes",
+    "no": "No",
+    "online": "Online",
+    "offline": "Offline",
+    "active": "Active",
+    "inactive": "Inactive",
+    "noData": "No data available",
+    "error": "Something went wrong",
+    "retry": "Try again",
+    "comingSoon": "Coming soon",
+    "lockedFeature": "This feature requires a higher plan",
+    "upgrade": "Upgrade Plan"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "kumbung": "Kumbung",
+    "batches": "Batches",
+    "harvest": "Harvest",
+    "waste": "Waste",
+    "alerts": "Alerts",
+    "reports": "Reports",
+    "guide": "Guide",
+    "camera": "Camera AI",
+    "chatbot": "AI Assistant",
+    "settings": "Settings",
+    "organization": "Organization",
+    "billing": "Billing",
+    "admin": "Admin",
+    "logout": "Logout",
+    "profile": "Profile"
+  },
+  "auth": {
+    "login": "Log In",
+    "register": "Create Account",
+    "logout": "Log Out",
+    "email": "Email address",
+    "password": "Password",
+    "confirmPassword": "Confirm password",
+    "name": "Full name",
+    "organizationName": "Farm / Organization name",
+    "rememberMe": "Remember me",
+    "forgotPassword": "Forgot password?",
+    "noAccount": "Don't have an account?",
+    "haveAccount": "Already have an account?",
+    "signUp": "Sign up",
+    "signIn": "Sign in",
+    "loggingIn": "Logging in...",
+    "registering": "Creating account...",
+    "errors": {
+      "emailRequired": "Email is required",
+      "passwordRequired": "Password is required",
+      "passwordMin": "Password must be at least 8 characters",
+      "passwordMismatch": "Passwords do not match",
+      "nameRequired": "Name is required",
+      "orgNameRequired": "Organization name is required",
+      "invalidCredentials": "Invalid email or password",
+      "emailExists": "An account with this email already exists"
+    },
+    "trial": "Start 14-day free trial — no credit card required"
+  },
+  "landing": {
+    "hero": {
+      "title": "Smart Mushroom Cultivation, Simplified",
+      "subtitle": "Monitor, automate, and optimize your oyster mushroom kumbung with real-time IoT sensors, AI insights, and data-driven harvest tracking.",
+      "cta": "Start Free Trial",
+      "demo": "View Demo",
+      "stats": {
+        "farms": "Active Farms",
+        "uptime": "System Uptime",
+        "harvests": "Harvests Tracked",
+        "accuracy": "Sensor Accuracy"
+      }
+    },
+    "features": {
+      "title": "Everything you need to grow smarter",
+      "subtitle": "From sensor monitoring to harvest analytics — all in one platform",
+      "monitoring": {
+        "title": "Real-time Monitoring",
+        "desc": "Track temperature, humidity, CO₂, and moisture across all kumbung with live sensor dashboards."
+      },
+      "automation": {
+        "title": "Smart Automation",
+        "desc": "Control foggers, fans, and exhaust systems remotely or set automated rules based on sensor thresholds."
+      },
+      "ai": {
+        "title": "AI-Powered Insights",
+        "desc": "Get cultivation recommendations, contamination detection, and yield predictions powered by machine learning."
+      },
+      "harvest": {
+        "title": "Harvest Analytics",
+        "desc": "Track yield by batch, grade, and kumbung. Understand trends to maximize your production output."
+      },
+      "waste": {
+        "title": "Waste Management",
+        "desc": "Log and route baglog waste to compost, animal feed, or biomass for a sustainable circular farm."
+      },
+      "alerts": {
+        "title": "Intelligent Alerts",
+        "desc": "Get notified immediately when conditions drift outside optimal ranges before contamination occurs."
+      }
+    },
+    "pricing": {
+      "title": "Simple, transparent pricing",
+      "subtitle": "Choose the plan that fits your farm size",
+      "starter": {
+        "name": "Starter",
+        "price": "Free",
+        "desc": "For small farms just getting started",
+        "features": [
+          "Up to 5 kumbung",
+          "Real-time sensor monitoring",
+          "Manual actuator control",
+          "Batch & harvest tracking",
+          "90-day data history",
+          "Email alerts"
+        ]
+      },
+      "smart": {
+        "name": "Smart",
+        "price": "$29",
+        "period": "/month",
+        "desc": "For growing operations with AI insights",
+        "features": [
+          "Up to 10 kumbung",
+          "Everything in Starter",
+          "AI cultivation recommendations",
+          "In-app AI chatbot assistant",
+          "Advanced reports & export",
+          "1-year data history"
+        ]
+      },
+      "pro": {
+        "name": "Pro",
+        "price": "$79",
+        "period": "/month",
+        "desc": "For professional farms with full automation",
+        "features": [
+          "Up to 20 kumbung",
+          "Everything in Smart",
+          "Computer vision contamination detection",
+          "Camera snapshot analysis",
+          "Priority support",
+          "Custom integrations"
+        ]
+      },
+      "popular": "Most Popular",
+      "getStarted": "Get Started",
+      "contactUs": "Contact Us"
+    },
+    "cta": {
+      "title": "Ready to grow smarter?",
+      "subtitle": "Join farms already using MycoSync to increase yield and reduce losses.",
+      "button": "Start Free Trial"
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome back, {name}",
+    "overview": "Farm Overview",
+    "totalKumbung": "Total Kumbung",
+    "onlineKumbung": "Online",
+    "activeBatches": "Active Batches",
+    "todayHarvest": "Today's Harvest",
+    "openAlerts": "Open Alerts",
+    "recentActivity": "Recent Activity",
+    "sensorSummary": "Sensor Summary",
+    "quickActions": "Quick Actions",
+    "addKumbung": "Add Kumbung",
+    "newBatch": "New Batch",
+    "recordHarvest": "Record Harvest",
+    "viewAlerts": "View Alerts"
+  },
+  "kumbung": {
+    "title": "Kumbung",
+    "add": "Add Kumbung",
+    "edit": "Edit Kumbung",
+    "delete": "Delete Kumbung",
+    "detail": "Kumbung Detail",
+    "deviceId": "Device ID",
+    "location": "Location",
+    "mqttTopic": "MQTT Topic Prefix",
+    "packageTier": "Package Tier",
+    "lastSeen": "Last Seen",
+    "sensors": "Live Sensors",
+    "temperature": "Temperature",
+    "humidity": "Humidity",
+    "co2": "CO₂",
+    "moisture": "Moisture",
+    "actuators": "Actuators",
+    "fogger": "Fogger",
+    "fan": "Fan",
+    "exhaust": "Exhaust",
+    "light": "Light",
+    "turnOn": "Turn On",
+    "turnOff": "Turn Off",
+    "history": "Sensor History",
+    "noKumbung": "No kumbung added yet",
+    "addFirst": "Add your first kumbung to get started",
+    "deleteConfirm": "Are you sure you want to delete {name}? This will remove all associated data.",
+    "unit": {
+      "temperature": "°C",
+      "humidity": "%",
+      "co2": "ppm",
+      "moisture": "%"
+    },
+    "status": {
+      "optimal": "Optimal",
+      "warning": "Warning",
+      "critical": "Critical",
+      "unknown": "No data"
+    }
+  },
+  "batches": {
+    "title": "Batches",
+    "add": "New Batch",
+    "edit": "Edit Batch",
+    "batchCode": "Batch Code",
+    "spawnType": "Spawn Type",
+    "spawnBatchCode": "Spawn Batch Code",
+    "baglogCount": "Baglog Count",
+    "currentStage": "Current Stage",
+    "startedAt": "Started",
+    "estimatedHarvest": "Estimated Harvest",
+    "stages": {
+      "preparation": "Preparation",
+      "sterilization": "Sterilization",
+      "inoculation": "Inoculation",
+      "incubation": "Incubation",
+      "fruiting": "Fruiting",
+      "completed": "Completed",
+      "failed": "Failed"
+    },
+    "checklist": "Stage Checklist",
+    "stageLog": "Stage Log",
+    "advanceStage": "Advance to Next Stage",
+    "markFailed": "Mark as Failed",
+    "noBatches": "No active batches",
+    "startFirst": "Start your first batch to begin tracking cultivation"
+  },
+  "harvest": {
+    "title": "Harvest Log",
+    "add": "Record Harvest",
+    "harvestNumber": "Harvest #",
+    "weightKg": "Weight (kg)",
+    "quality": "Quality Grade",
+    "pricePerKg": "Price per kg",
+    "totalRevenue": "Total Revenue",
+    "harvestedAt": "Harvested At",
+    "grades": {
+      "grade_a": "Grade A",
+      "grade_b": "Grade B",
+      "grade_c": "Grade C",
+      "rejected": "Rejected"
+    },
+    "summary": {
+      "totalWeight": "Total Weight",
+      "totalRevenue": "Total Revenue",
+      "avgYield": "Avg Yield/Batch",
+      "bestGrade": "Best Grade %"
+    }
+  },
+  "waste": {
+    "title": "Waste Management",
+    "add": "Record Waste",
+    "wasteType": "Waste Type",
+    "weightKg": "Weight (kg)",
+    "route": "Disposal Route",
+    "partner": "Disposal Partner",
+    "disposedAt": "Disposed At",
+    "routes": {
+      "compost": "Compost",
+      "animal_feed": "Animal Feed",
+      "biomass": "Biomass",
+      "landfill": "Landfill",
+      "other": "Other"
+    },
+    "circularScore": "Circular Economy Score",
+    "diverted": "Waste Diverted from Landfill"
+  },
+  "alerts": {
+    "title": "Alerts",
+    "openAlerts": "Open Alerts",
+    "resolvedAlerts": "Resolved",
+    "resolve": "Mark Resolved",
+    "resolvedAt": "Resolved At",
+    "severity": {
+      "critical": "Critical",
+      "warning": "Warning",
+      "info": "Info"
+    },
+    "types": {
+      "temperature_high": "Temperature Too High",
+      "temperature_low": "Temperature Too Low",
+      "humidity_high": "Humidity Too High",
+      "humidity_low": "Humidity Too Low",
+      "co2_high": "CO₂ Level High",
+      "moisture_out_of_range": "Moisture Out of Range",
+      "contamination_detected": "Contamination Detected",
+      "actuator_failure": "Actuator Failure",
+      "system_offline": "System Offline",
+      "batch_failure": "Batch Failure",
+      "custom": "Alert"
+    },
+    "noAlerts": "No open alerts — everything looks good!"
+  },
+  "reports": {
+    "title": "Reports",
+    "generate": "Generate Report",
+    "period": "Period",
+    "export": "Export to PDF",
+    "exportCsv": "Export to CSV",
+    "yieldTrend": "Yield Trend",
+    "sensorAnalytics": "Sensor Analytics",
+    "batchPerformance": "Batch Performance",
+    "revenueReport": "Revenue Report",
+    "sustainabilityReport": "Sustainability Report",
+    "lockedMessage": "Advanced reports are available on the Smart and Pro plans"
+  },
+  "camera": {
+    "title": "Camera AI",
+    "capture": "Take Snapshot",
+    "analyze": "Analyze",
+    "latestSnapshot": "Latest Snapshot",
+    "history": "Snapshot History",
+    "contaminationScore": "Contamination Score",
+    "growthStage": "Growth Stage",
+    "detections": "Detections",
+    "noCamera": "No snapshots yet",
+    "lockedMessage": "Computer vision is available on the Pro plan"
+  },
+  "chatbot": {
+    "title": "AI Assistant",
+    "placeholder": "Ask about your cultivation conditions...",
+    "send": "Send",
+    "thinking": "Thinking...",
+    "suggestions": [
+      "Why is my humidity dropping?",
+      "What's the best temperature for fruiting?",
+      "How do I identify contamination?",
+      "When should I advance to the next stage?"
+    ],
+    "lockedMessage": "The AI chatbot is available on Smart and Pro plans"
+  },
+  "settings": {
+    "title": "Settings",
+    "profile": "Profile",
+    "organization": "Organization",
+    "notifications": "Notifications",
+    "security": "Security",
+    "updateProfile": "Update Profile",
+    "changePassword": "Change Password",
+    "currentPassword": "Current password",
+    "newPassword": "New password",
+    "confirmNewPassword": "Confirm new password",
+    "language": "Language",
+    "selectLanguage": "Select language",
+    "languages": {
+      "en": "English",
+      "id": "Bahasa Indonesia"
+    },
+    "notif": {
+      "emailAlerts": "Email alerts",
+      "emailAlertsDesc": "Receive alert notifications by email",
+      "criticalOnly": "Critical alerts only",
+      "criticalOnlyDesc": "Only notify me for critical-severity alerts",
+      "harvestReminders": "Harvest reminders",
+      "harvestRemindersDesc": "Remind me when a batch is near its predicted harvest",
+      "weeklyReport": "Weekly summary",
+      "weeklyReportDesc": "Email me a weekly production summary"
+    },
+    "dangerZone": "Danger Zone",
+    "deleteOrg": "Delete Organization"
+  },
+  "admin": {
+    "title": "Admin Panel",
+    "members": "Members",
+    "assignments": "Kumbung Assignment",
+    "subscription": "Subscription",
+    "addMember": "Add Member",
+    "editMember": "Edit Member",
+    "tempPasswordHint": "Share this temporary password with the new member. They can change it after logging in.",
+    "leaveBlankGenerate": "Leave blank to auto-generate",
+    "assignUser": "Assign user...",
+    "noAssignees": "No assignees yet",
+    "currentTier": "Current Tier",
+    "setTierHint": "Set the subscription tier for this organization.",
+    "fullBilling": "Full billing & plans",
+    "adminOnlyTier": "Only admins can change the subscription tier.",
+    "roles": {
+      "admin": "Admin",
+      "group_manager": "Group Manager",
+      "farmer": "Farmer",
+      "operator": "Operator"
+    }
+  },
+  "billing": {
+    "title": "Billing & Subscription",
+    "currentPlan": "Current Plan",
+    "usage": "Usage",
+    "kumbungUsed": "{used} / {max} Kumbung",
+    "changePlan": "Change Plan",
+    "cancelSubscription": "Cancel Subscription",
+    "invoices": "Invoices",
+    "trialEnds": "Trial ends {date}",
+    "subscriptionEnds": "Subscription renews {date}"
+  },
+  "organization": {
+    "title": "Organization",
+    "members": "Members",
+    "inviteMember": "Invite Member",
+    "role": "Role",
+    "roles": {
+      "admin": "Admin",
+      "group_manager": "Group Manager",
+      "farmer": "Farmer",
+      "operator": "Operator"
+    },
+    "removeUser": "Remove",
+    "pendingInvites": "Pending Invites"
+  }
+}
